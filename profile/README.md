@@ -14,7 +14,7 @@
 
 <br />
 
-NOVA builds infrastructure across Web3 and cybersecurity, end to end: smart contracts, apps, bots, documentation. Everything here is designed, written and shipped in-house.
+NOVA builds secure infrastructure for Web3, end to end: smart contracts, apps, bots, documentation. Everything here is designed, written and shipped in-house.
 
 <br />
 
@@ -48,26 +48,14 @@ NOVA builds infrastructure across Web3 and cybersecurity, end to end: smart cont
 
 ## Also from NOVA
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nova-cyber-and-technology/nova-cti-weekly"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/cti-dark.png" />
-    <img src="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/cti-light.png" alt="NovaCTI" width="100%" />
-  </picture></a>
-      <br />
-      TÜBİTAK-approved threat intelligence. The <a href="https://github.com/nova-cyber-and-technology/nova-cti-weekly">weekly feed</a> ships IOCs in STIX 2.1, ATT&amp;CK mappings and Sigma and YARA rules.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nova-cyber-and-technology/ulgen"><picture>
+<a href="https://github.com/nova-cyber-and-technology/ulgen">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/ulgen-dark.png" />
-    <img src="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/ulgen-light.png" alt="Ulgen" width="100%" />
-  </picture></a>
-      <br />
-      An <a href="https://github.com/nova-cyber-and-technology/ulgen">open source charting terminal</a> for crypto traders, with second candles, order flow and server-side alerts.
-    </td>
-  </tr>
-</table>
+    <img src="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/ulgen-light.png" alt="Ulgen" width="49%" />
+  </picture>
+</a>
+
+**[Ulgen](https://github.com/nova-cyber-and-technology/ulgen)** is an open source charting terminal for crypto traders, with second candles, order flow and server-side alerts.
 
 <br />
 

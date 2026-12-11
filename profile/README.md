@@ -1,46 +1,88 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/banner-dark.png" />
+    <img src="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/banner-light.png" alt="NOVA Cyber & Technology" width="100%" />
+  </picture>
+</p>
 
-# NOVA Cyber & Technology
+<p align="center">
+  <a href="https://novatechnology.app">Website</a> &nbsp;·&nbsp;
+  <a href="https://novacont.gitbook.io/nova-docs">Docs</a> &nbsp;·&nbsp;
+  <a href="https://discord.gg/novacont">Discord</a> &nbsp;·&nbsp;
+  <a href="mailto:support@novatechnology.app">Contact</a>
+</p>
 
-A small team building infrastructure across cybersecurity, Web3, and AI.
+<br />
 
-[Website](https://novatechnology.app) • [Docs](https://novacont.gitbook.io/nova-docs) • [Discord](https://discord.gg/novacont)
+NOVA builds infrastructure across Web3 and cybersecurity, end to end: smart contracts, apps, bots, documentation. Everything here is designed, written and shipped in-house.
 
-</div>
+<br />
 
----
+<p align="center">
+  <a href="https://github.com/nova-cyber-and-technology/novacont"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/novacont-dark.png" />
+    <img src="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/novacont-light.png" alt="NovaCont: non-custodial escrow, live on Base mainnet" width="100%" />
+  </picture></a>
+</p>
 
-## What we do
+**[NovaCont](https://github.com/nova-cyber-and-technology/novacont)** is our flagship: a non-custodial escrow protocol for digital services and online agreements, live on Base mainnet. Funds are locked in a smart contract at confirmation and released only by fixed on-chain rules. Timeouts guarantee that no agreement stalls and no funds get stuck.
 
-NOVA builds infrastructure that doesn't leave gaps. From smart contracts to threat intelligence platforms. We build everything end to end ourselves: contracts, frontend, docs, all of it.
+[Open the app](https://www.novacont.tech) &nbsp;·&nbsp; [Documentation](https://novacont.gitbook.io/nova-docs) &nbsp;·&nbsp; [Contracts](https://github.com/nova-cyber-and-technology/novacont)
 
-## Products
+<br />
 
-**[NovaCont](https://www.novacont.tech/)** - Decentralized escrow protocol running on Base. Currently live on Sepolia testnet, mainnet is a few weeks out. Includes dispute resolution and a reputation system.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/ecosystem-dark.png" />
+    <img src="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/ecosystem-light.png" alt="NovaCont, NovaCont Lite and Nova Gateway" width="100%" />
+  </picture>
+</p>
 
-**NovaCont Lite** - The TON/Telegram Mini App version of NovaCont, built for fast, low-cost escrow inside messaging platforms.
+| | Where | What it is |
+| --- | --- | --- |
+| **[NovaCont](https://github.com/nova-cyber-and-technology/novacont)** | Base · Solidity | The protocol and web app. ETH and USDT, Chainlink pricing, NovaJury dispute resolution. |
+| **[NovaCont Lite](https://github.com/nova-cyber-and-technology/novacont-lite)** | TON · Tact | Escrow as a Telegram Mini App, live at [@NovaCont_Lite_bot](https://t.me/NovaCont_Lite_bot). |
+| **[Nova Gateway](https://github.com/nova-cyber-and-technology/novacont-gateway)** | Discord | `/escrow` from any server, with a reputation that spans both chains. |
 
-**NovaCTI** - TÜBİTAK-approved, AI-assisted Cyber Threat Intelligence platform. IOC enrichment, MITRE ATT&CK mapping, automated detection rule generation.
+<br />
 
-## Stack
+## Also from NOVA
 
-`Solidity` `Ethereum` `Base` `TON` - contracts
-`Python` `FastAPI` `Node.js` - backend
-`Docker` `Linux` `Nginx` `Cloudflare` - infrastructure
-`LLM / RAG` `Threat Analysis` - AI
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nova-cyber-and-technology/nova-cti-weekly"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/cti-dark.png" />
+    <img src="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/cti-light.png" alt="NovaCTI" width="100%" />
+  </picture></a>
+      <br />
+      TÜBİTAK-approved threat intelligence. The <a href="https://github.com/nova-cyber-and-technology/nova-cti-weekly">weekly feed</a> ships IOCs in STIX 2.1, ATT&amp;CK mappings and Sigma and YARA rules.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nova-cyber-and-technology/ulgen"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/ulgen-dark.png" />
+    <img src="https://raw.githubusercontent.com/nova-cyber-and-technology/.github/main/profile/assets/ulgen-light.png" alt="Ulgen" width="100%" />
+  </picture></a>
+      <br />
+      An <a href="https://github.com/nova-cyber-and-technology/ulgen">open source charting terminal</a> for crypto traders, with second candles, order flow and server-side alerts.
+    </td>
+  </tr>
+</table>
 
-## Reporting a vulnerability
+<br />
 
-Found a security issue? Email us before disclosing it publicly: **security@novatechnology.app**
+## How we build
 
-## Contact
+- **Non-custodial by default.** Our contracts hold funds by code, not by trust. Not even NOVA can move them.
+- **Honest about limits.** Unaudited contracts and admin-mediated disputes are stated plainly in each README, never rounded up.
+- **Simple where it counts.** Every dependency is an attack surface. We leave out what we do not need.
 
-Website: [novatechnology.app](https://novatechnology.app)
-Discord: [discord.gg/novacont](https://discord.gg/novacont)
-Email: support@novatechnology.app
+**Stack** &nbsp; Solidity · Tact · TypeScript · Python · Node.js · Docker · Cloudflare
 
----
+## Security
 
-<div align="center">
-Building secure infrastructure, one commit at a time.
-</div>
+Found a vulnerability? Write to **security@novatechnology.app** before disclosing it publicly.
+
+<br />
+
+<p align="center"><sub>Building secure, digital futures.</sub></p>
